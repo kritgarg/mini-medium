@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: var(--font-newsreader);
+  --font-sans: var(--font-manrope);
+  --font-mono: var(--font-space-mono);
+
+  --color-primary: #ff5345;
+  --color-primary-container: #e04a3e;
+  
+  --color-tertiary: #333333;
+  --color-tertiary-container: #1c1c1c;
+  
+  --color-surface: #ffffff;
+  --color-surface-lowest: #f9f9f9;
+  
+  --color-background-blue: #baddf8; /* Background blue from image */
+
+  --color-on-surface: #1c1c1c;
+  --color-on-surface-variant: #444444;
+
+  --color-outline-variant: #e0e0e0;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background-blue);
+    /* Subtle rounded grid pattern over the blue */
+    background-image: 
+      linear-gradient(rgba(255,255,255,0.7) 1.5px, transparent 1.5px),
+      linear-gradient(90deg, rgba(255,255,255,0.7) 1.5px, transparent 1.5px);
+    background-size: 100px 100px;
+    background-position: -1px -1px;
+    
+    color: var(--color-on-surface);
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+  }
+}
+
+
